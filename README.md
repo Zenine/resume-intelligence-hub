@@ -29,14 +29,18 @@ Works for any industry — software, healthcare, finance, law, design, academia,
 .
 ├── profiles/              # Single source of truth
 │   ├── master.md          # Job-resume source
+│   ├── numbers.md         # Fact layer for numbers (exact values + provenance + restricted claims)
 │   ├── research.md        # Grant-application source (optional)
-│   ├── skills.md          # Competency matrix
-│   └── stories.md         # STAR story library
+│   ├── skills.md          # Competency matrix + confirmed non-experience boundary
+│   └── stories.md         # STAR (+ Reflection) story library
 ├── jobs/
 │   ├── templates/
 │   ├── market-watch/      # Target companies + hiring signals
-│   └── applications/{company}-{role}-{YYYY-MM-DD}/
+│   └── applications/
+│       ├── tracker.md     # Three-table tracker (formal / inbound / watchlist)
+│       └── {company}-{role}-{YYYY-MM-DD}/
 ├── verification/          # Pre-submission fact-checking
+│   ├── privacy-policy.md  # L1–L4 privacy & disclosure tiers
 │   ├── credentials/       # Non-sensitive originals
 │   ├── references.md      # Path-reference index (sensitive originals stay local)
 │   └── {date}-web-check.md
@@ -49,7 +53,7 @@ Works for any industry — software, healthcare, finance, law, design, academia,
 ```
 
 ### 2. Seven workflows the agent executes on the hub
-- **Career planning & gap analysis** — name a stretch target 1-2 levels up, diff the capability gap (skill / scope / credential / network), turn it into a quarterly SMART plan. Run first after bootstrap, re-run every ~quarter.
+- **Career planning & gap analysis** — clarify non-negotiables, sketch an Odyssey three-path plan when needed, name a stretch target 1-2 levels up, diff the capability gap (skill / scope / credential / network), triage JD gaps, and turn it into a quarterly SMART plan. Run first after bootstrap, re-run every ~quarter.
 - **JD sourcing** — find good JDs (active web search by stretch target, or triage a JD you have)
 - **JD-tailored resume** — generate a custom resume from `profiles/master.md` against a specific JD
 - **Interview prep** — predict questions, prep STAR answers, tech review, behavioral strategy
@@ -108,7 +112,7 @@ The skill's `SKILL.md` file instructs the agent on the full bootstrap flow: 8-qu
 8. **STAR stories separate from facts** — crafted retelling vs. raw data
 9. **Monolingual output** — pick one of Chinese / English at bootstrap, don't mix
 10. **AI-IDE agnostic** — uses `AGENTS.md` cross-IDE convention
-11. **Attribution boundary** — personal ownership, team outcomes, and company outcomes are labeled separately; forecasts and pipeline are not treated as revenue
+11. **Attribution, two-layer numbers & negative boundaries** — personal ownership, team outcomes, and company outcomes stay separate; verified qualifiers are never upgraded; `profiles/numbers.md` keeps exact provenance while resumes round measured ratios; confirmed non-experience in `profiles/skills.md` prevents AI embellishment.
 
 ## Complementary skills in the ecosystem
 

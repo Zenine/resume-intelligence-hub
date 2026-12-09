@@ -6,7 +6,7 @@
 
 ## Steps
 
-**Framework anchors**: behavioral interviews follow **BEI (Behavioral Event Interviewing, McClelland)** — past behavior predicts future behavior. Answers use **STAR (Situation / Task / Action / Result)**. Stories live in `profiles/stories.md`.
+**Framework anchors**: behavioral interviews follow **BEI (Behavioral Event Interviewing, McClelland)** — past behavior predicts future behavior. Answers use **STAR (Situation / Task / Action / Result)**; for major architecture, strategy, or high-stakes trade-off stories, append 1–2 sentences of **Reflection** summarizing the reusable principle under business, org, and domain constraints without drifting away from the target positioning. Stories live in `profiles/stories.md`.
 
 ### 1. Predict questions
 Generate three types based on the JD:
@@ -25,10 +25,11 @@ Generate three types based on the JD:
 **Questions for the interviewer** (the ones you ask)
 - 3-5 questions that show depth of thought (avoid anything Googleable)
 
-### 2. Prep STAR answers
+### 2. Prep STAR (+ Reflection) answers & boundary scripts
 Pull the best-matching stories from `profiles/stories.md`. If stories are thin:
 - Surface the gap to the user immediately
 - Don't invent stories on the fly
+- Check `profiles/skills.md` ("Confirmed non-experience") and `profiles/numbers.md` (disallowed/restricted claims) so the candidate has candid, defensible boundary scripts for any adjacent-experience follow-up.
 
 ### 3. Topic review list
 For the required competencies, list what the user should brush up on:

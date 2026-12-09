@@ -30,12 +30,12 @@ These are what make the hub work. Preserve them when bootstrapping.
 2. **Positioning lock in AGENTS.md** — the target role level / industry is declared once at the top of AGENTS.md; every generated resume biases toward it. Change target = edit one file, not reprompt each time.
 3. **Multi-track separation (if enabled)** — recruitment, research/grant applications, and credential/promotion dossiers have different formats, languages, emphasis, and evidence requirements. Keep their data sources and output folders distinct.
 4. **Credential / promotion dossier track (optional)** — senior professional titles, licensing, board certification, promotion packets, and similar dossiers need their own evidence matrix. They reuse `profiles/master.md` but organize proof in `credential-applications/` (or `职称/` in Chinese hubs), not inside job-application folders.
-5. **Verification system, path-references only** — sensitive originals (IDs, contracts, certificates, appointment letters, diplomas) are NOT copied into Git. `verification/references.md` holds a path-reference index to local/cloud/public-URL locations. The repo stays shareable; originals stay out of version control.
-6. **Public-source cross-check before high-stakes submissions** — before senior-role interviews, grant applications, or credential / promotion dossiers, run a `verification/{date}-web-check.md` pass to cross-check every load-bearing claim.
-7. **Personal attribution boundary** — distinguish personal ownership, team/department outcomes, and company-wide outcomes. For senior resumes, never convert a quote, pipeline, forecast, or group metric into personal revenue/P&L unless there is evidence.
+5. **Verification & 4-tier privacy policy** — sensitive originals (L4: IDs, contracts, certificates, appointment letters, diplomas) are NOT copied into Git. `verification/privacy-policy.md` defines L1–L4 boundaries, and `verification/references.md` holds a path-reference index to local/cloud/public-URL locations. The repo stays shareable; originals stay out of version control.
+6. **Public-source cross-check before high-stakes submissions** — before senior-role interviews, grant applications, or credential / promotion dossiers, run a `verification/{date}-web-check.md` pass to cross-check every load-bearing claim and scan for local-path or draft-tag leaks.
+7. **Personal attribution, two-layer numbers & negative boundaries** — distinguish personal ownership, team/department outcomes, and company-wide outcomes; never upgrade verified qualifiers (`contributed` → `led`). Store exact figures and provenance in `profiles/numbers.md` (fact layer), and apply presentation rules in resumes (round measured ratios with `~`, keep countable facts exact, label planned/contracted values). Record confirmed non-experience explicitly in `profiles/skills.md` so AI never embellishes adjacent work.
 8. **todo.md vs changelog.md** — todo is only pending work; completed items migrate to changelog, dated, reverse-chronological. No stale `[x]` marks accumulating. Agents must read both before starting and update both when closing a task.
-9. **Per-application folders** — each attempt lives at `jobs/applications/{company}-{role}-{YYYY-MM-DD}/`. Same company, second attempt = second folder.
-10. **STAR stories are a separate asset** — `profiles/stories.md` holds interview-ready narratives, distinct from factual `master.md`.
+9. **Per-application folders + three-table tracker** — each attempt lives at `jobs/applications/{company}-{role}-{YYYY-MM-DD}/`, indexed in `jobs/applications/tracker.md` (formal applications / inbound outreach / watchlist). Same company, second attempt = second folder.
+10. **STAR (+ Reflection) stories are a separate asset** — `profiles/stories.md` holds interview-ready narratives (adding 1–2 sentences of Reflection for major architecture/decision stories), distinct from factual `master.md`.
 11. **Monolingual output** — the hub is either all Chinese or all English. Pick one at bootstrap; don't mix.
 
 ## Referenced frameworks (cite these by name when coaching)
@@ -162,14 +162,17 @@ Based on answers, copy from `templates/cn/` or `templates/en/`. Remove research-
 .
 ├── profiles/
 │   ├── master.md          # 招聘数据源
+│   ├── numbers.md         # 数字事实层（精确值 + 口径 + 来源 + 禁用清单）
 │   ├── research.md        # 仅科研轨启用时
-│   ├── skills.md
-│   └── stories.md
+│   ├── skills.md          # 能力矩阵（含「本人确认无经验」边界）
+│   └── stories.md         # STAR / STAR + Reflection 故事库
 ├── jobs/
 │   ├── templates/
 │   ├── market-watch/
 │   └── applications/
+│       └── tracker.md     # 正式投递 / 被动触达 / 候选池三表台账
 ├── verification/
+│   ├── privacy-policy.md  # L1–L4 隐私与披露分级规范
 │   ├── references.md
 │   └── 证书资质/            # 或 credentials/（英文）
 ├── 职称/                    # 或 credential-applications/（可选）
@@ -233,7 +236,7 @@ All templates use **plain-prose instructions instead of `{{placeholder}}` tokens
 
 Once the hub exists and AGENTS.md is loaded, the agent handles these. See workflow files next to this SKILL.md:
 
-- `workflows/career-planning.md` — **direction-setting**. Name the stretch target, diff the four-gap frame (skill / scope / credential / network), write back a quarterly SMART plan into `todo.md`. Run first after bootstrap, re-run every ~quarter.
+- `workflows/career-planning.md` — **direction-setting**. Clarify non-negotiables, sketch an Odyssey three-path plan when needed, name the stretch target, diff the four-gap frame (skill / scope / credential / network), triage JD gaps, and write back a quarterly SMART plan into `todo.md`. Run first after bootstrap, re-run every ~quarter.
 - `workflows/jd-sourcing.md` — **find** good JDs (before you can tailor one) — channel selection by region/seniority/field, stretch-target calibration, warm-intro protocol
 - `workflows/jd-tailored-resume.md` — generate a custom resume for a specific JD
 - `workflows/interview-prep.md` — predict questions, prepare STAR answers, tech review
@@ -274,7 +277,7 @@ Install any of the above with `npx skills add <owner/repo@skill> -g -y`. They co
 - **Don't** generate a resume by rewriting an old resume. Always regenerate from `profiles/master.md` against the specific JD.
 - **Don't** merge recruitment and research profiles into one. The separation is load-bearing when both tracks exist.
 - **Don't** skip verification before high-stakes submissions. One unverifiable claim can sink a whole application.
-- **Don't** blur ownership. Label outcomes as personal / team / department / company, and keep quotes, pipeline, forecasts, and actual revenue separate.
+- **Don't** blur ownership or upgrade qualifiers. Label outcomes as personal / team / department / company, keep quotes, pipeline, forecasts, and actual revenue separate, never polish `contributed` into `led`, and never write confirmed non-experience from `profiles/skills.md` into a resume.
 
 ## Template index
 

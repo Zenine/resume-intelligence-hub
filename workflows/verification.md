@@ -10,14 +10,18 @@ A single claim that fails a public-source check can sink an entire application. 
 
 ## Steps
 
-### 1. Enumerate load-bearing claims
+### 1. Enumerate load-bearing claims & run hygiene checks
 Scan the outgoing resume.md / proposal and list every:
 - **Education**: institution, program, degree, year
 - **Employer**: legal name, ownership relationship (watch "subsidiary" / "joint venture" phrasing), tenure dates
 - **Title**: role, reporting line, scope
-- **Projects / funded work**: IDs (grants, standards), dollar amounts, role (PI vs. contributor)
-- **Numbers**: quantified outcomes (revenue, users, headcount, AUM, clients, caseload)
+- **Projects / funded work**: IDs (grants, standards), dollar amounts, role (PI vs. contributor — verify qualifiers were not upgraded)
+- **Numbers**: quantified outcomes — verify every number maps back to `profiles/numbers.md`, respects the two-layer presentation rule, and includes no unsupported negative zero claims ("zero incidents")
 - **Third-party endorsements**: credentials, awards, honors, references
+
+Also run a **privacy & leak pass** against `verification/privacy-policy.md` (L1–L4):
+- No L3 internal notes (comp floor, recruiter notes, draft tags like `TBD` / `unverified`) or L4 originals leaked into outgoing files
+- No local filesystem paths (`/Users/...`, `C:\Users\...`) or internal hostnames/IPs
 
 ### 2. Cross-check each claim
 For every item, check at least 2 independent public sources. Common channels by region / field:

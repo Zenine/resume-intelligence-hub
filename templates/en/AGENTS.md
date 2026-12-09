@@ -36,13 +36,15 @@ The two have completely different formats, tone, and emphasis. Always keep them 
 Before any task, read these for context:
 
 - `profiles/master.md` — full work history and project/portfolio archive (**authoritative source for job resumes**)
-- `profiles/skills.md` — competency matrix
-- `profiles/stories.md` — STAR story library (interview prep)
+- `profiles/skills.md` — competency matrix (including the "Confirmed non-experience" boundary table)
+- `profiles/stories.md` — STAR / STAR + Reflection story library (interview prep)
+- `profiles/numbers.md` — **fact layer for numbers**: exact values, definitions, time windows, evidence sources, and restricted claims
 <!-- Research track enabled: add -->
 - `profiles/research.md` — research output archive (**authoritative source for grant applications**)
 <!-- End -->
+- `jobs/applications/tracker.md` — three-table application tracker (formal applications, inbound outreach, watchlist)
 - `resumes-archive/` — historical resumes (read-only, not a data source)
-- `verification/` — supporting materials and public-source fact-checking
+- `verification/` — supporting materials, 4-tier privacy policy (`privacy-policy.md`), and public-source fact-checking
 - `assessments/` — personality tests, 360 feedback, etc. (optional, for interview strategy)
 - `todo.md` — current pending work only
 - `changelog.md` — completed work archive, reverse-chronological
@@ -111,11 +113,15 @@ When the user works on a professional title, license, board certification, inter
 
 - Resume body in **English**; technical terms in original form when appropriate
 - Match output language to target employer
-- All content grounded in real experience — no fabrication
+- All content grounded in real experience — no fabrication; strictly honor the "Confirmed non-experience" table in `profiles/skills.md`
 - Separate personal ownership, team outcomes, and company-wide metrics; never treat quotes, pipeline, forecasts, or group metrics as personal revenue/P&L without evidence
-- **One-number rule — every resume bullet must contain at least one quantified element** (Google's XYZ formula: Accomplished [X] as measured by [Y], by doing [Z])
-- Interview stories follow **STAR** (Situation / Task / Action / Result)
+- **Never upgrade qualifiers**: verified qualifiers such as "contributed to" or "assisted with" must never be polished into "led" or "owned"
+- **Language hygiene**: internal draft tags (`TBD`, `unverified`, `internal only`) and local filesystem paths must never leak into outgoing artifacts
+- **Two-layer number discipline**: store exact values and provenance in `profiles/numbers.md`; in outgoing resumes/letters, round measured ratios with `~`, keep countable facts exact, and label planned/contracted values explicitly. Every resume bullet keeps at least one quantified element (Google's XYZ formula: Accomplished [X] as measured by [Y], by doing [Z])
+- **Constraints are outcomes**: when delivering under regulatory, privacy, resource, or org constraints, frame them as `constraint → design → compliant result` rather than background filler
+- Interview stories follow **STAR** (Situation / Task / Action / Result); major architecture or decision stories add 1–2 sentences of **Reflection**
 - Grant "research basis" narratives reference the **Heilmeier Catechism** (9 questions)
+- Keep hub docs factual — record facts and rules, not process self-certification or defensive disclaimers
 - Professional but warm tone
 
 ## Task management

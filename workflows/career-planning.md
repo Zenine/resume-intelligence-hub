@@ -37,9 +37,16 @@ Optional fifth dimension when relevant:
 
 If any of these are thin or absent, flag it. A gap analysis built on a half-populated `profiles/` will be garbage-in, garbage-out — pause and seed profiles first.
 
-### 2. Name the stretch target (or re-examine the existing one)
+### 2. Ask non-negotiables first, then run Odyssey three-path planning
 
-Apply the **stretch target heuristic** from `workflows/jd-sourcing.md`:
+Before locking a single stretch target, clarify the user's **non-negotiables** — rank cash flow, family time, commute/location, health, autonomy, and ceiling so the target survives real life rather than collapsing at offer stage.
+
+When the user is torn between directions, run a three-path **Odyssey Plan** sketch before picking one primary vector:
+- **Foundation path**: compound current domain and role depth with low downside.
+- **Offense path**: stretch 1–2 levels up or into a higher-ceiling platform/domain.
+- **Option path**: preserve an asymmetric side track (research, credential, product prototype, or advisory option) without breaking non-negotiables.
+
+Then apply the **stretch target heuristic** from `workflows/jd-sourcing.md`:
 
 - **Level**: 1-2 levels above current. Not same-level (no growth); not 3+ levels (delusional unless founder path).
 - **Comp**: 1.2-1.5x floor on external moves; 2-3x ceiling when simultaneously leveling up AND shifting company type.
@@ -80,7 +87,14 @@ Example row (senior IC → first-line engineering manager):
 | Credential | Public talk / writing on engineering leadership | weighting | 2 quarters (1 conference talk + 1 blog series) |
 | Network | 5+ engineering managers at target-stage startups in network | weighting | continuous — start now |
 
-### 5. Turn the gap into a SMART quarterly plan
+### 5. Triage JD gaps and turn them into a SMART quarterly plan
+
+Do not chase every requirement from a single JD. Bucket each skill gap into three tiers first:
+- **Must learn**: recurring core requirement across multiple target-seat JDs.
+- **Need to understand**: enough conceptual fluency to evaluate trade-offs and collaborate, without claiming production mastery.
+- **Defer for now**: outlier or one-off JD requirement; record in `profiles/skills.md` ("Confirmed non-experience" if applicable) so it doesn't distort the plan.
+
+When closing a **Must learn** gap via a learn-by-building project, design it to produce verifiable artifacts: clear README, runnable demo, evaluation log, failure cases, explicit skill mapping, and a clear boundary on how it may (or may not) be cited on a resume.
 
 Not the whole 24-month plan — that becomes inert. Just **this quarter**:
 

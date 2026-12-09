@@ -51,3 +51,13 @@ _To be filled_
 
 - English: native / fluent / professional / conversational
 - Other: read / meet / negotiate / write formally
+
+---
+
+## Confirmed non-experience (never write into resumes; answer candidly in interviews)
+
+> Explicitly record skills you have confirmed you do NOT have, along with adjacent-experience boundaries, so an AI agent never embellishes adjacent work into core claims.
+
+| Skill | Confirmed date | Adjacent experience & boundary |
+|-------|----------------|--------------------------------|
+| _Example: Domain-Driven Design (DDD)_ | _YYYY-MM-DD_ | _Confirmed no hands-on experience; never include in tailored resumes_ |

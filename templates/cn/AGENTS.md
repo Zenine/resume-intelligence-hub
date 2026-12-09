@@ -36,13 +36,15 @@
 在执行任何任务前，先阅读以下文件获取上下文：
 
 - `profiles/master.md` — 完整的工作经历、项目/作品档案（**招聘简历的权威数据源**）
-- `profiles/skills.md` — 能力矩阵
-- `profiles/stories.md` — STAR 故事库（面试准备）
+- `profiles/skills.md` — 能力矩阵（含「本人确认无经验」负向边界表）
+- `profiles/stories.md` — STAR / STAR + Reflection 故事库（面试准备）
+- `profiles/numbers.md` — **数字事实层**：可被追问数字的精确值、统计口径、时间窗、证据来源与禁用清单
 <!-- 科研轨启用时追加：-->
 - `profiles/research.md` — 科研成果档案（**课题申报的权威数据源**）
 <!-- 结束 -->
+- `jobs/applications/tracker.md` — 投递台账（正式投递、被动触达、候选池三表分离）
 - `简历/` — 历史招聘简历归档（只读，不作为数据源）
-- `verification/` — 佐证材料与公开资料核查
+- `verification/` — 佐证材料、四级隐私规范（`privacy-policy.md`）与公开资料核查
 - `assessments/` — 性格测评、360 反馈等（面试策略参考，可选）
 - `todo.md` — 当前待办，只放未完成事项
 - `changelog.md` — 已完成事项归档，按日期倒序
@@ -111,11 +113,15 @@
 
 - 正文使用**中文**；专业术语可保留原文
 - 简历输出语言按目标单位选择
-- 所有建议基于真实经历，不捏造
+- 所有建议基于真实经历，不捏造；严格遵守 `profiles/skills.md` 中的「本人确认无经验」边界
 - 区分个人主导、团队成果和公司/集团口径；不要把报价、商机、预测或集团指标直接写成个人营收 / P&L
-- **量化优先 — 一条要点至少一个数字**（Google XYZ 公式：Accomplished [X] as measured by [Y], by doing [Z]）
-- 面试故事按 **STAR** 结构（Situation / Task / Action / Result）
+- **限定词不得升级**：经核查标为 `参与` / `协助` 的角色，禁止在润色中升级为 `主导`
+- **语言纪律**：内部草稿标注（如 `待补证`、`口述`、`内部口径`）和本机绝对路径不得漏入对外文本
+- **数字两层制**：事实层（`profiles/numbers.md`）记精确值与口径；呈现层（简历/求职信）对测量比率降精度加「约」，可点数事实保持精确，规划/合同值标明性质；每条简历要点至少一个数字（Google XYZ 公式：Accomplished [X] as measured by [Y], by doing [Z]）
+- **约束即成果**：在合规、隐私、算力或组织约束下交付的结果，按「约束 → 方案 → 结果」写，不把约束当背景一笔带过
+- 面试故事按 **STAR** 结构（Situation / Task / Action / Result），重大架构或决策故事补 1-2 句 **Reflection**
 - 课题申报的研究基础叙事参考 **Heilmeier Catechism** 9 问
+- 仓库文档只记事实和规则，不写过程自证或防御性表述
 - 专业但有温度的语气
 
 ## 任务管理原则
